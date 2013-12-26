@@ -7,27 +7,27 @@ ESVA exists out of the following components
 |-
 | ESVA component || E.F.A component || Website || Notes
 |-
-| CentOS 5.10 || -> upgrade to Centos 6.5 || || http://www.centos.org
+| CentOS 5.10 || -> upgrade to Centos 6.5 || - || http://www.centos.org
 |-
-| Webmin || || || http://www.webmin.com/ 
+| Webmin || - || - || http://www.webmin.com/ 
 |-
-| Mailwatch || || || https://github.com/endelwar/mailwatch
+| Mailwatch || - || - || https://github.com/endelwar/mailwatch
 |-
-| Mailgraph || || || http://mailgraph.schweikert.ch/
+| Mailgraph || - || - || http://mailgraph.schweikert.ch/
 |-
-| SQL Grey || || || http://sqlgrey.sourceforge.net/
+| SQL Grey || - || - || http://sqlgrey.sourceforge.net/
 |-
-| SpamAssassin || || || http://spamassassin.apache.org/
+| SpamAssassin || - || - || http://spamassassin.apache.org/
 |-
-| Postfix || || || http://www.postfix.org/
+| Postfix || - || - || http://www.postfix.org/
 |-
-| ClamAV || || || http://www.clamav.net/lang/en/
+| ClamAV || - || - || http://www.clamav.net/lang/en/
 |-
-| Apache 2 || || || http://httpd.apache.org/
+| Apache 2 || - || - || http://httpd.apache.org/
 |-
-| PHP 5  || || || http://php.net/
+| PHP 5  || - || - || http://php.net/
 |-
-| MySQL || || ||
+| MySQL || - || - ||
 |-
-| RRDTool || || ||
+| RRDTool || - || - ||
 |}
