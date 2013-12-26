@@ -5,7 +5,7 @@ ESVA exists out of the following components
 
 {|
 |-
-| ESVA component || E.F.A component || Notes || Website 
+| '''ESVA component''' || '''E.F.A component''' || '''Notes''' || '''Website''' 
 |-
 | CentOS 5.10 || -> upgrade to Centos 6.5 || - || http://www.centos.org
 |-
@@ -33,6 +33,8 @@ ESVA exists out of the following components
 |-
 | - FuzzyOCR || - || - || -
 |-
+| - Kam.cf || - || - || -
+|-
 | Perl - MAIL-DKIM || - || - || -
 |-
 | Postfix || - || - || http://www.postfix.org/
@@ -46,4 +48,18 @@ ESVA exists out of the following components
 | MySQL || - || - ||
 |-
 | RRDTool || - || - ||
+|}
+
+Custom scripts:
+{|
+|-
+| '''ESVA component''' || '''E.F.A component''' || '''Notes'''
+|-
+| Install/Build ||  ks.cfg & build.bash || Centos installation with kickstart and a build script
+|-
+| esva-configure || efa-init || esva-configure was a one time run after the system has been deployed 'init' is an better name'
+|-
+| - || efa-configure || configure system after deployment (ip change for example)
+|-
+| esva-update || efa-update || Update script
 |}
