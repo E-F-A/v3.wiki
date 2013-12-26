@@ -5,7 +5,7 @@ ESVA exists out of the following components
 
 {|
 |-
-| ESVA component || E.F.A component || Website || Notes
+| ESVA component || E.F.A component || Notes || Website 
 |-
 | CentOS 5.10 || -> upgrade to Centos 6.5 || - || http://www.centos.org
 |-
@@ -18,6 +18,22 @@ ESVA exists out of the following components
 | SQL Grey || - || - || http://sqlgrey.sourceforge.net/
 |-
 | SpamAssassin || - || - || http://spamassassin.apache.org/
+|-
+| - Botnet || - || Spamassassin add-on || -
+|-
+| - PDF Info || - || Spamassassin add-on || -
+|-
+| - Image Info || - || Spamassassin add-on || -
+|-
+| - Pyzor || - || - || -
+|-
+| - Razor || - || - || -
+|-
+| - DCC || - || - || -
+|-
+| - FuzzyOCR || - || - || -
+|-
+| Perl - MAIL-DKIM || - || - || -
 |-
 | Postfix || - || - || http://www.postfix.org/
 |-
