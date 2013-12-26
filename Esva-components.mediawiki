@@ -1,0 +1,22 @@
+This page describes the components that are used in ESVA an how these are re-created inside E.F.A v3
+
+ESVA exists out of the following components
+
+
+{|
+|-
+| ESVA component || E.F.A component || Website || Notes
+|-
+| CentOS 5.10 || -> upgrade to Centos 6.5 || || http://www.centos.org
+| Webmin || || || http://www.webmin.com/ 
+| Mailwatch || || || https://github.com/endelwar/mailwatch
+| Mailgraph || || || http://mailgraph.schweikert.ch/
+| SQL Grey || || || http://sqlgrey.sourceforge.net/
+| SpamAssassin || || || http://spamassassin.apache.org/
+| Postfix || || || http://www.postfix.org/
+| ClamAV || || || http://www.clamav.net/lang/en/
+| Apache 2 || || || http://httpd.apache.org/
+| PHP 5  || || || http://php.net/
+| MySQL || || ||
+| RRDTool || || ||
+|}
