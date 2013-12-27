@@ -4,3 +4,5 @@ Kickstart is used to start the installation/build of E.F.A.
 2. bootup the system from the netinstall boot cd
 3. At the 'Welcome to CentOS (grub) screen press 'tab' to edit the boot line.
 4. append the following to the existing line: `ks=http://dl.efa-project.org/build/3.0.0.0/ks.cfg`
+
+(**note:** downloading the raw directly from github does not work, so the ks.cfg file is fetched every 10 minutes by dl.efa-project.org from github)
