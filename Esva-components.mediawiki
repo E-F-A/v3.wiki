@@ -21,7 +21,7 @@ ESVA exists out of the following components
 |-
 | - Botnet || - || Spamassassin add-on || -
 |-
-| - PDF Info || - || Spamassassin add-on || -
+| - PDF Info || TBD - may keep || Spamassassin add-on || -
 |-
 | - Image Info || - || Spamassassin add-on || -
 |-
@@ -31,7 +31,7 @@ ESVA exists out of the following components
 |-
 | - DCC || - || - || -
 |-
-| - FuzzyOCR || - || - || -
+| - FuzzyOCR || TBD - may substitute || || -
 |-
 | - Kam.cf || - || - || -
 |-
