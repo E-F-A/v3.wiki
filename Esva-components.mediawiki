@@ -7,47 +7,47 @@ ESVA exists out of the following components
 |-
 | '''ESVA component''' || '''E.F.A component''' || '''Notes''' || '''Website''' 
 |-
-| CentOS 5.10 || -> upgrade to Centos 6.5 || - || http://www.centos.org
+| CentOS 5.10 i386 || Centos 6.5 x64 || Moved to 64bit || http://www.centos.org
 |-
-| Webmin || - || - || http://www.webmin.com/ 
+| Webmin 1.360 || Webmin 1.660 || - || http://www.webmin.com/ 
 |-
-| Mailwatch || - || - || https://github.com/endelwar/mailwatch
+| Mailwatch 1.0.3 (custom) || MailWatch 1.2.0-beta-4 || - || https://github.com/endelwar/mailwatch
 |-
-| Mailgraph || - || - || http://mailgraph.schweikert.ch/
+| Mailgraph 1.14 || Mailgraph 1.14 || - || http://mailgraph.schweikert.ch/
 |-
-| SQL Grey || - || - || http://sqlgrey.sourceforge.net/
+| SQL Grey 1.7.6 || SQL Grey 1.8.0 || - || http://sqlgrey.sourceforge.net/
 |-
-| SpamAssassin || - || - || http://spamassassin.apache.org/
+| SpamAssassin 3.3.1 || SpamAssassin 3.3.1 || - || http://spamassassin.apache.org/
 |-
-| - Botnet || - || Spamassassin add-on || -
+| - Botnet || - || dead project || -
 |-
-| - PDF Info || TBD - may keep || Spamassassin add-on || -
+| - PDF Info || PDF Info || Spamassassin add-on || -
 |-
-| - Image Info || - || Spamassassin add-on || -
+| - Image Info || packaged with spamassassin by default || Spamassassin add-on || -
 |-
-| - Pyzor || - || - || -
+| - Pyzor || Pyzor || - || -
 |-
-| - Razor || - || - || -
+| - Razor 2.84 || 2.84 || - || -
 |-
-| - DCC || - || - || -
+| - DCC 1.3.92 || DCC 1.3.154 || - || -
 |-
 | - FuzzyOCR || TBD - may substitute || || -
 |-
-| - Kam.cf || - || - || -
+| - Kam.cf || Kam.cf || - || http://www.pccc.com/downloads/SpamAssassin/contrib/KAM.cf
 |-
-| Perl - MAIL-DKIM || - || - || -
+| - sare channels || none || Sare channels stopped updating. || -
 |-
-| Postfix || - || - || http://www.postfix.org/
+| Postfix 2.3.3 || Postfix 2.6.6 || - || http://www.postfix.org/
 |-
-| ClamAV || - || - || http://www.clamav.net/lang/en/
+| ClamAV 0.98-2 || ClamAV 0.98-2 || - || http://www.clamav.net/lang/en/
 |-
-| Apache 2 || - || - || http://httpd.apache.org/
+| Apache 2.2.3 || - || Apache 2.2.15 || http://httpd.apache.org/
 |-
-| PHP 5  || - || - || http://php.net/
+| PHP 5.1.6  || PHP 5.3.3 || - || http://php.net/
 |-
-| MySQL || - || - ||
+| MySQL 5.0 || MySQL 5.1 || - ||
 |-
-| RRDTool || - || - ||
+| RRDTool 1.4.7 || RRDTool 1.3.8 (x64) || - ||
 |}
 
 Custom scripts:
