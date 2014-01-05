@@ -31,7 +31,7 @@ ESVA exists out of the following components
 |-
 | - DCC 1.3.92 || DCC 1.3.154 || - || -
 |-
-| - FuzzyOCR || TBD - may substitute || || -
+| - FuzzyOCR || ImageCeberus || Replaced || http://pralab.diee.unica.it/imageCerberus
 |-
 | - Kam.cf || Kam.cf || - || http://www.pccc.com/downloads/SpamAssassin/contrib/KAM.cf
 |-
