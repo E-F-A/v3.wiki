@@ -17,7 +17,7 @@ ESVA exists out of the following components
 |-
 | SQL Grey 1.7.6 || SQL Grey 1.8.0 || - || http://sqlgrey.sourceforge.net/
 |-
-| SpamAssassin 3.3.1 || SpamAssassin 3.3.1 || - || http://spamassassin.apache.org/
+| SpamAssassin 3.3.1 || SpamAssassin 3.3.1 || With latest Spamassassin rules || http://spamassassin.apache.org/
 |-
 | - Botnet || - || dead project || -
 |-
