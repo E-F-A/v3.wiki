@@ -35,7 +35,7 @@ ESVA exists out of the following components
 |-
 | - Kam.cf || Kam.cf || - || http://www.pccc.com/downloads/SpamAssassin/contrib/KAM.cf
 |-
-| - sare channels || Sought Channel || Sare channels stopped updating. || -
+| - sare channels || Sought Channel || Sare channels stopped updating. || http://wiki.apache.org/spamassassin/SoughtRules
 |-
 | Postfix 2.3.3 || Postfix 2.6.6 || - || http://www.postfix.org/
 |-
