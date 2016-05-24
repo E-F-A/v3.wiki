@@ -1,7 +1,1 @@
-<html>
-<head>
-   <!-- HTML meta refresh URL redirection -->
-   <meta http-equiv="refresh"
-   content="0; url=https://wiki.efa-project.org/">
-</head>
-</html>
+https://wiki.efa-project.org
